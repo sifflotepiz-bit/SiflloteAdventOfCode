@@ -1,7 +1,170 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b4cd7aa-123a-4c00-ac5a-65c5d92d9ebb" name="Changes" comment="add 2001">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/SiflloteAdventOfCode.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/SiflloteAdventOfCode.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2026/05/day05-Rhythmic Factory.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/2026/05/day05-Rhythmic Factory.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2026/07/day07-Lava Flows.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/2026/07/day07-Lava Flows.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2026/07/input_test.txt" beforeDir="false" afterPath="$PROJECT_DIR$/2026/07/input_test.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sifflotepiz-bit&quot;
+  }
+}</component>
   <component name="GithubDefaultAccount">
     <option name="defaultAccountId" value="d2e02e10-6d6b-402e-9466-509f3bb2b8f3" />
   </component>
-  <component name="PropertiesComponent">{}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sifflotepiz-bit/SiflloteAdventOfCode.git&quot;,
+    &quot;accountId&quot;: &quot;d2e02e10-6d6b-402e-9466-509f3bb2b8f3&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000022921116296" />
+      <entry key="S2" value="1.0610612259144052" />
+      <entry key="S5" value="1.7506082608382192" />
+      <entry key="S10" value="3.2478706283983247" />
+      <entry key="S30" value="6.756605986521567" />
+      <entry key="S60" value="8.603521114398607" />
+      <entry key="M2" value="10.499771361815741" />
+      <entry key="M5" value="17.307840030983215" />
+      <entry key="M10" value="35.37180101728231" />
+      <entry key="M15" value="56.28471211698091" />
+      <entry key="M30" value="106.52528293617944" />
+      <entry key="H1" value="157.14128270670327" />
+      <entry key="H2" value="194.24467092908594" />
+      <entry key="H4" value="216.92862702349825" />
+      <entry key="D1" value="238.3955829060068" />
+      <entry key="W1" value="242.33553571010597" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.490558032879108E-71" />
+      <entry key="MS500" value="8.520401549042668E-15" />
+      <entry key="S2" value="3.0381905996173766E-4" />
+      <entry key="S5" value="0.039178337783196654" />
+      <entry key="S10" value="0.19793518581393418" />
+      <entry key="S30" value="0.5827840836769691" />
+      <entry key="S60" value="0.763605628574924" />
+      <entry key="M2" value="0.8964137202411112" />
+      <entry key="M5" value="1.5944868011550752" />
+      <entry key="M10" value="4.481392467568188" />
+      <entry key="M15" value="7.905879379506712" />
+      <entry key="M30" value="15.516579966378147" />
+      <entry key="H1" value="22.599815058852133" />
+      <entry key="H2" value="27.58637103058318" />
+      <entry key="H4" value="30.584157457730345" />
+      <entry key="D1" value="33.39843563660113" />
+      <entry key="W1" value="33.91322492265061" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.004910208494225893" />
+      <entry key="MS500" value="0.34531865257143013" />
+      <entry key="S2" value="0.7965807837406887" />
+      <entry key="S5" value="1.5252809536493976" />
+      <entry key="S10" value="3.166388193934952" />
+      <entry key="S30" value="7.152231817565811" />
+      <entry key="S60" value="9.252050947880004" />
+      <entry key="M2" value="11.33084576171136" />
+      <entry key="M5" value="18.86698223384888" />
+      <entry key="M10" value="39.818129787293714" />
+      <entry key="M15" value="64.15324893953293" />
+      <entry key="M30" value="122.00720997817523" />
+      <entry key="H1" value="179.7160720695194" />
+      <entry key="H2" value="221.81574470779958" />
+      <entry key="H4" value="247.50428406577177" />
+      <entry key="D1" value="271.79246684268963" />
+      <entry key="W1" value="276.2485354093159" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3N8QXPikHD7S97NAFKGDm5Oq1Bd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/useradb/PycharmProjects/Python-Exercices",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.." />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5b4cd7aa-123a-4c00-ac5a-65c5d92d9ebb" name="Changes" comment="" />
+      <created>1796626253343</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796626253343</updated>
+      <workItem from="1796626254499" duration="5298000" />
+      <workItem from="1796634574558" duration="1056000" />
+    </task>
+    <task id="LOCAL-00001" summary="add 2001">
+      <option name="closed" value="true" />
+      <created>1796626305229</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796626305229</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add 2001" />
+    <option name="LAST_COMMIT_MESSAGE" value="add 2001" />
+  </component>
 </project>
