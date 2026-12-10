@@ -6,6 +6,7 @@ __pycache__/
 # Les données lié à un compte ne doivent pas se retrouver sur le GIT
 input_challenge.txt
 input.txt
+.idea/
 
 
 # C extensions
